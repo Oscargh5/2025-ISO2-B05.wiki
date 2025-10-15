@@ -1,3 +1,7 @@
+
+<img width="276" height="274" alt="Captura de pantalla 2024-11-17 190238" src="https://github.com/user-attachments/assets/30e63ecc-86b9-4f6c-bc39-a760e48c920a" />
+
+
 # 📖 Bienvenidos a nuestro proyecto de gestión bibliotecaria para la asignatura ISO II
 
 A lo largo de esta wiki iremos documentando todo el proceso de elaboración del proyecto, desde el inicio, hasta que el proyecto esté terminado.  
