@@ -9,5 +9,5 @@ Daremos contexto acerca de los integrantes del grupo y los roles asignados, reun
 
 | 🧑‍💻 **Nombre** | 🎯 **Rol** | 📝 **Responsabilidades principales** |
 |------------------|-------------|-------------------------------------|
-| **Javier Fernández Alcázar** | Coordinador | Organización del equipo, control de versiones y documentación general. |
-| **Óscar García Herrera** | Desarrollador principal | Implementación del backend, gestión de la base de datos y API. |
+| **Óscar García Herrera** | Coordinador | Organización del equipo, control de versiones y documentación general. |
+| **Javier Fernández Alcázar** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
