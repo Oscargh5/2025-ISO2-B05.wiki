@@ -11,3 +11,10 @@ Daremos contexto acerca de los integrantes del grupo y los roles asignados, reun
 |------------------|-------------|-------------------------------------|
 | **Óscar García Herrera** | Coordinador | Organización del equipo, control de versiones y documentación general. |
 | **Javier Fernández Alcázar** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
+| **Oussama Abbassa** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
+| **Arturo Jiménez Vargas** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
+| **Denís Alberca García** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
+| **Daniel Gallego Mora** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
+
+
+
