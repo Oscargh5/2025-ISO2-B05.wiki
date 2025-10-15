@@ -31,7 +31,7 @@ Daremos contexto acerca de los integrantes del grupo y los roles asignados, reun
 | **Grado** | Ingeniería Informática |
 | **Centro** | Escuela Superior de Informática (UCLM) |
 | **Curso académico** | 2025 / 2026 |
-| **Profesor responsable** | [Nombre del docente] |
+| **Profesor responsable** | [Moises] |
 
 ---
 
