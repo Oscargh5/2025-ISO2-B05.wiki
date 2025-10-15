@@ -15,6 +15,7 @@ Daremos contexto acerca de los integrantes del grupo y los roles asignados, reun
 | **Arturo Jiménez Vargas** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
 | **Denís Alberca García** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
 | **Daniel Gallego Mora** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
+| **Fernando de Haro Fernández** | Animador | Aplaude cuando algo sale bien |
 
 
 
