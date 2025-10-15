@@ -20,5 +20,18 @@ Daremos contexto acerca de los integrantes del grupo y los roles asignados, reun
 | **Daniel Gallego Mora** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
 | **Fernando de Haro Fernández** | Animador | Aplaude cuando algo sale bien |
 
+---
 
+### 🧾 Información del proyecto
+
+| Elemento | Descripción |
+|-----------|-------------|
+| **Nombre del proyecto** | Sistema de Gestión Bibliotecaria |
+| **Asignatura** | Ingeniería del Software II (ISO II) |
+| **Grado** | Ingeniería Informática |
+| **Centro** | Escuela Superior de Informática (UCLM) |
+| **Curso académico** | 2025 / 2026 |
+| **Profesor responsable** | [Nombre del docente] |
+
+---
 
