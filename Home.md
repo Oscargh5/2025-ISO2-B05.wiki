@@ -1,4 +1,6 @@
 
+![alt](https://esi.uclm.es/assets/uploads/2022/03/uclm_esi4.png)
+
 # 📖 Bienvenidos a nuestro proyecto de gestión bibliotecaria para la asignatura ISO II
 
 A lo largo de esta wiki iremos documentando todo el proceso de elaboración del proyecto, desde el inicio, hasta que el proyecto esté terminado.  
