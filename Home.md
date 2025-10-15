@@ -12,13 +12,14 @@ Daremos contexto acerca de los integrantes del grupo y los roles asignados, reun
 
 | 🧑‍💻 **Nombre** | 🎯 **Rol** | 📝 **Responsabilidades principales** |
 |------------------|-------------|-------------------------------------|
-| **Óscar García Herrera** | Coordinador | Organización del equipo, control de versiones y documentación general. |
-| **Javier Fernández Alcázar** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
-| **Oussama Abbassa** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
-| **Arturo Jiménez Vargas** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
-| **Denís Alberca García** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
-| **Daniel Gallego Mora** | Desarrollador principal| Implementación del backend, gestión de la base de datos y API. |
-| **Fernando de Haro Fernández** | Animador | Aplaude cuando algo sale bien |
+| **Óscar García Herrera** | 🧭 Coordinador del Proyecto | Supervisión general del proyecto, planificación y control de tareas, comunicación con el profesor, validación de entregas y documentación final. |
+| **Javier Fernández Alcázar** | 🧩 Analista de Requisitos | Identificación y documentación de requisitos funcionales y no funcionales, definición de casos de uso, apoyo en la trazabilidad y coordinación con el arquitecto. |
+| **Oussama Abbassa** | 🏗️ Arquitecto de Software | Diseño de la arquitectura general del sistema, definición de tecnologías, módulos y patrones de diseño, coordinación entre front-end y back-end. |
+| **Arturo Jiménez Vargas** | 💻 Desarrollador Backend | Implementación de la lógica de negocio y conexión con la base de datos, desarrollo de servicios y controladores, documentación técnica del código. |
+| **Denís Alberca García** | 🌐 Desarrollador Frontend | Diseño e implementación de la interfaz de usuario, desarrollo de vistas y componentes, integración con el backend mediante API REST. |
+| **Daniel Gallego Mora** | 🧪 Responsable de Calidad | Elaboración del plan de calidad, diseño y ejecución de pruebas, control de métricas de cobertura y verificación de requisitos funcionales. |
+| **Fernando de Haro Fernández** | ⚙️ Gestor de Configuración / DevOps | Administración del repositorio GitHub, gestión de ramas y versiones (Git Flow y Semantic Versioning), automatización de builds y despliegues. |
+
 
 ---
 
