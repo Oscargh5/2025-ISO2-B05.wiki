@@ -1,1 +1,1 @@
-<meta http-equiv="refresh" content="0; url=Inicio" />
+<meta http-equiv="refresh" content="0; url=[Inicio](https://github.com/Oscargh5/2025-ISO2-B05/wiki/1.-%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB-Home)" />
