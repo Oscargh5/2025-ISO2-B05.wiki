@@ -35,3 +35,11 @@ Daremos contexto acerca de los integrantes del grupo y los roles asignados, reun
 | **Profesor responsable** | Moises |
 
 ---
+
+## 📖 Enlaces a los repositorios del Trabajo Teórico de Testing
+
+[Trabajo Teórico Problema 1](https://github.com/DanielGallegoMora1/ISO2-2025-GrupoB05-Testing-P1)
+[Trabajo Teórico Problema 2](https://github.com/JaviFdezAlc/ISO2-2025-GrupoB05-Testing-P2)
+[Trabajo Teórico Problema 3](https://github.com/DanielGallegoMora1/ISO2-2025-GrupoB05-Testing-P3)
+
+---
